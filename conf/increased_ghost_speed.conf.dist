@@ -1,0 +1,28 @@
+#
+# This file is free software; as a special exception the author gives
+# unlimited permission to copy and/or distribute it, with or without
+# modifications, as long as this notice is preserved.
+#
+
+########################################
+# Increased Ghost Speed module configuration
+########################################
+#
+#    IncreasedGhostSpeed.Enable
+#        Description: Enables additional player movement speed while released as a ghost.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+#
+
+IncreasedGhostSpeed.Enable = 1
+
+#
+#    IncreasedGhostSpeed.Rate
+#        Description: Multiplier applied to ghost run and swim speed.
+#                     This is applied on top of the normal ghost and Night Elf wisp speed auras.
+#        Default:     1.5
+#        Range:       0.1 - 50.0
+#
+
+IncreasedGhostSpeed.Rate = 1.5
+
